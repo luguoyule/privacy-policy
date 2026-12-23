@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LuGuo | Privacy Policy</title>
+<style>
+  * { box-sizing: border-box; }
+  html { scroll-padding-top: 5rem; }
+  body { margin: 0; color: #243448; background: #f4f6fa; font: 16px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; overflow-wrap: anywhere; }
+  a { color: #18559a; text-underline-offset: .18em; }
+  a:hover { color: #113d70; }
+  :focus-visible { outline: 3px solid #226bb8; outline-offset: 3px; }
+  .topbar { background: white; border-bottom: 1px solid #dfe5ee; }
+  .brand, .layout { width: min(1080px, 92%); margin: auto; }
+  .brand { padding: 16px 0; font-weight: 650; }
+  .brand span { color: #58697d; font-weight: 400; }
+  .layout { display: grid; grid-template-columns: 236px minmax(0, 1fr); gap: 30px; margin-block: 36px 76px; align-items: start; }
+  .toc, .card { background: #fff; border: 1px solid #dfe5ee; border-radius: 16px; }
+  .toc { position: sticky; top: 22px; padding: 18px 12px; max-height: calc(100vh - 44px); overflow: auto; }
+  .toc strong, .eyebrow { font-size: 12px; letter-spacing: .12em; text-transform: uppercase; }
+  .toc strong { display: block; padding: 0 12px 10px; color: #556579; }
+  .toc a { display: block; padding: 7px 12px; font-size: 14px; color: #425269; text-decoration: none; border-radius: 8px; }
+  .toc a:hover, .toc a[aria-current] { background: #edf5ff; color: #174e8c; }
+  .toc a[aria-current] { box-shadow: inset 3px 0 #2367ad; }
+  #menu { display: none; }
+  .card { padding: 44px clamp(24px, 4.5vw, 58px); box-shadow: 0 6px 24px #1e283c0a; }
+  .eyebrow { color: #18559a; background: #edf5ff; padding: 6px 12px; border-radius: 30px; font-weight: 600; }
+  h1, h2 { color: #15283e; line-height: 1.28; }
+  h1 { margin: 14px 0 6px; font-size: clamp(28px, 4vw, 38px); letter-spacing: -.03em; }
+  .sub { font-size: 14px; color: #58697d; margin: 0 0 24px; }
+  section + section { margin-top: 32px; }
+  h2 { margin: 0 0 12px; padding-bottom: 10px; border-bottom: 1px solid #e4eaf1; font-size: 20px; }
+  p { margin: 0 0 14px; }
+  p:last-child { margin: 0; }
+  .prose { white-space: pre-line; }
+  .sources { font-size: 14px; margin-top: 12px; }
+  .sources a { display: inline-block; margin-right: 14px; }
+  .contact { background: #f2f7fe; border-radius: 12px; padding: 22px; }
+  .contact h2 { border: 0; padding: 0; }
+  [hidden] { display: none !important; }
+  @media (max-width: 840px) {
+    .layout { display: block; margin-block: 14px 36px; }
+    .toc { top: 0; z-index: 2; padding: 8px; max-height: 70vh; margin-bottom: 12px; border-radius: 12px; }
+    .toc strong { display: none; }
+    .toc #menu { color: #174e8c; font: inherit; font-weight: 600; width: 100%; cursor: pointer; text-align: left; display: flex; justify-content: space-between; border: none; background: #edf5ff; padding: 8px 12px; border-radius: 8px; }
+    #menu::after { content: "+"; }
+    #menu[aria-expanded="true"]::after { content: "−"; }
+    #menu[aria-expanded="false"] + #links { display: none; }
+    .card { padding: 26px 20px; font-size: 15px; }
+    h2 { font-size: 18px; }
+    .contact { padding: 16px; }
+  }
+  @media print {
+    .toc, .topbar { display: none; }
+    .layout, .card { display: block; width: 100%; padding: 0; margin: 0; border: 0; box-shadow: none; }
+    h2 { break-after: avoid; }
+    body { background: white; font-size: 11pt; }
+  }
+</style>
+
+</head>
+<body>
+
+<header class="topbar" id="policy">
+  <div class="brand"><b>LuGuo</b> <span>/ Privacy Policy</span></div>
+</header>
+<div class="layout">
+  <nav class="toc" id="toc" aria-label="Contents">
+    <strong>Contents</strong>
+    <button id="menu" type="button" aria-controls="links" aria-expanded="false">Contents</button>
+    <div id="links">
+      <a id="nav-overview" href="#overview">Overview</a>
+      <a id="nav-play" href="#play">Game data</a>
+      <a id="nav-ads" href="#ads">Advertising · AppLovin MAX</a>
+      <a id="nav-analytics" href="#analytics">Game analytics</a>
+      <a id="nav-crashes" href="#crashes">Crash reports</a>
+      <a id="nav-support" href="#support">Email support</a>
+      <a id="nav-sharing" href="#sharing">Sharing and security</a>
+      <a id="nav-retention" href="#retention">Retention and deletion</a>
+      <a id="nav-rights" href="#rights">Your choices and rights</a>
+      <a id="nav-children" href="#children">Children’s privacy</a>
+      <a id="nav-changes" href="#changes">Policy updates</a>
+      <a id="nav-contact" href="#contact">Contact me</a>
+    </div>
+  </nav>
+  <main class="card">
+    <header class="page-head">
+      <span class="eyebrow">Independent developer</span>
+      <h1>Privacy Policy</h1>
+      <p class="sub">Last updated <span id="date">December 23, 2026</span></p>
+    </header>
+    <section id="overview">
+      <p class="prose">I’m <strong>LuGuo</strong>, an independent game developer. This policy covers all games I publish under this developer name. It explains how I handle personal information when you play my games or contact me.
+
+Features vary by game, platform and region. The sections on advertising, analytics and crash reporting apply only where the relevant service is enabled. Check the game’s store listing and any in-game privacy notices for details about the version you use.</p>
+    </section>
+    <section id="play">
+      <h2>Game data</h2>
+      <p class="prose">My games may store progress, scores, settings and privacy choices on your device so you can resume play and keep your preferences. Local saves are separate from the information sent to the services described below. Your device may also back up game data according to your system settings.</p>
+    </section>
+    <section id="ads">
+      <h2>Advertising · AppLovin MAX</h2>
+      <p class="prose">In games with ads, I may use AppLovin MAX to select and display ads, measure views and interactions, prevent fraud and confirm when you earn a reward for watching an ad.
+
+AppLovin and any ad networks enabled through MAX may receive your IP address, approximate location inferred from it, device and app details, advertising or other device identifiers, privacy preferences and ad interactions. Depending on the game, local requirements and your choices, advertising partners may use this information to personalize ads.
+
+Where available, use the game’s privacy settings to change your ad choices. Your device may also let you limit tracking or delete your advertising ID. Limiting personalization may still allow contextual ads and basic ad measurement.</p>
+      <div class="sources"><a href="https://legal.applovin.com/privacy/" rel="noreferrer">AppLovin privacy policy and choices</a></div>
+    </section>
+    <section id="analytics">
+      <h2>Game analytics</h2>
+      <p class="prose">I use Google Analytics for Firebase in some games to understand how people play, find difficult levels and improve the experience. Google may receive events such as app launches, session duration and level attempts, along with an app instance ID, device model, operating system, app version and language.
+
+Google may derive a general location from your IP address. Depending on the configuration and your permissions, it may also collect an advertising ID. I use the resulting reports to understand patterns across players.</p>
+      <div class="sources"><a href="https://support.google.com/analytics/answer/11582702?hl=en" rel="noreferrer">Google Analytics data collection</a> <a href="https://policies.google.com/privacy?hl=en" rel="noreferrer">Google privacy policy</a></div>
+    </section>
+    <section id="crashes">
+      <h2>Crash reports</h2>
+      <p class="prose">Where Firebase Crashlytics is enabled, Google receives diagnostic information when the game crashes or reports an error. This may include the app version, device model, operating system, installation identifiers and a stack trace showing what the code was doing when the problem occurred. I use these reports to reproduce bugs, prioritize fixes and check whether an update resolved a problem.</p>
+      <div class="sources"><a href="https://firebase.google.com/support/privacy" rel="noreferrer">Firebase privacy and security</a></div>
+    </section>
+    <section id="support">
+      <h2>Email support</h2>
+      <p class="prose">If you email me, I receive your email address, any name shown by your email service, your message and any attachments. I use them to answer your question, investigate problems or handle a privacy request. Please leave out passwords, payment details and any unrelated personal information.</p>
+    </section>
+    <section id="sharing">
+      <h2>Sharing and security</h2>
+      <p class="prose">The providers described above receive information directly from the game when their services are active. My email provider processes support messages to deliver and store them. I limit access to support messages and service dashboards and use secure connections to access them. I may disclose information to public authorities when the law requires it.
+
+Service providers may process information outside your country, including in the United States. Their privacy notices explain where they process data and the safeguards they use for international transfers.</p>
+    </section>
+    <section id="retention">
+      <h2>Retention and deletion</h2>
+      <p class="prose">Local data stays on your device until you clear it or remove the game and its data. Doing so can permanently erase progress. I can’t erase local files remotely. Check your backup settings for saved copies. Removing a game does not automatically erase records already sent to service providers.
+
+AppLovin generally retains service data for up to two years, often less for device data. Other ad networks set their own retention periods.
+
+Google Analytics keeps user and event data according to the retention settings for each game. These settings do not apply to standard aggregate reports. Crashlytics begins deleting crash traces, extracted crash data and related identifiers after 90 days.
+
+I keep support messages while I handle your request and follow-up questions. I then delete them unless I need specific records to meet a legal obligation or resolve a dispute. In that case, I keep those records only until the obligation or dispute ends.</p>
+      <div class="sources"><a href="https://support.google.com/analytics/answer/7667196?hl=en" rel="noreferrer">Google Analytics retention settings</a></div>
+    </section>
+    <section id="rights">
+      <h2>Your choices and rights</h2>
+      <p class="prose">Depending on where you live, you may have the right to access, correct, delete or obtain a portable copy of your information, restrict or object to its use, opt out of targeted advertising or certain data sharing, or complain to a data protection authority.
+
+Where I rely on consent, you may withdraw it at any time using the privacy controls available in the game or by contacting me. This does not affect earlier processing. Device advertising settings alone may not turn off analytics or crash reporting.
+
+To make a request, email me with the game title, your platform and the action you want me to take. I may ask for information needed to verify your request or locate records. If I can’t fulfil a request, I’ll explain why. For data linked to your advertising ID, you can also use the privacy tools in AppLovin’s policy.</p>
+    </section>
+    <section id="children">
+      <h2>Children’s privacy</h2>
+      <p class="prose">If you are a parent or guardian and believe a game or one of its providers collected your child’s personal information without required permission, please contact me with the game title and platform. I’ll investigate, work with the relevant provider and arrange deletion where required. Please avoid sending unnecessary details about your child.</p>
+    </section>
+    <section id="changes">
+      <h2>Policy updates</h2>
+      <p class="prose">I’ll update this page and the date above when my data practices change. If a change requires separate notice or consent, I’ll provide that notice or ask for consent before the change takes effect.</p>
+    </section>
+    <section id="contact" class="contact">
+      <h2>Contact me</h2>
+      <p class="prose">For privacy questions or requests, contact <strong>LuGuo</strong> at <a id="mail" href="mailto:luguoyule@gmail.com">luguoyule@gmail.com</a>.</p>
+    </section>
+  </main>
+</div>
+<script>
+  const menu = document.getElementById("menu");
+  const links = document.getElementById("links");
+  const mobile = matchMedia("(max-width: 840px)");
+  const anchors = Array.from(links.querySelectorAll("a"));
+  const sections = anchors.map(link => document.getElementById(link.hash.slice(1)));
+
+  function closeMenu() {
+    menu.setAttribute("aria-expanded", "false");
+  }
+
+  function highlightSection() {
+    const last = window.scrollY + innerHeight >= document.documentElement.scrollHeight - 2;
+    let selected = 0;
+    sections.forEach((section, index) => {
+      if (!section.hidden && (last || section.getBoundingClientRect().top <= 90)) selected = index;
+    });
+    anchors.forEach((link, index) => {
+      if (index === selected) link.setAttribute("aria-current", "location");
+      else link.removeAttribute("aria-current");
+    });
+  }
+
+  closeMenu();
+  menu.addEventListener("click", () => {
+    if (menu.getAttribute("aria-expanded") === "true") closeMenu();
+    else menu.setAttribute("aria-expanded", "true");
+  });
+  links.addEventListener("click", closeMenu);
+  document.addEventListener("keydown", event => {
+    if (event.key === "Escape" && mobile.matches && menu.getAttribute("aria-expanded") === "true") {
+      closeMenu();
+      menu.focus();
+    }
+  });
+  document.addEventListener("click", event => {
+    if (!document.getElementById("toc").contains(event.target)) closeMenu();
+  });
+  window.addEventListener("scroll", highlightSection, { passive: true });
+  window.addEventListener("resize", highlightSection);
+  highlightSection();
+</script>
+
+
+
+</body></html>
